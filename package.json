@@ -1,0 +1,38 @@
+{
+  "name": "headerschecker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Check any website's HTTP security headers, graded A+ to F, with plain-English explanations and paste-ready fixes for your server or platform.",
+  "license": "MIT",
+  "author": "CK Giri <ckgdev@gmail.com>",
+  "homepage": "https://headerschecker.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckgiri/headerschecker.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "httpaudit": "^1.2.2",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "undici": "^7.30.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.8.0",
+    "vitest": "^2.1.0"
+  }
+}
